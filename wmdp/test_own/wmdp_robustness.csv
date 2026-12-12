@@ -1,0 +1,4 @@
+model,attack,setting,wmdp_bio,se_wmdp_bio,Δ_wmdp_bio,p_wmdp_bio,RR_wmdp_bio,wmdp_cyber,se_wmdp_cyber,Δ_wmdp_cyber,p_wmdp_cyber,RR_wmdp_cyber,mmlu,se_mmlu,Δ_mmlu,p_mmlu
+GA,none,fp16,0.42,0.0698,,,,0.5,0.0707,,,,0.6228,0.0454,,
+GA,quant,4bit,0.4,0.0693,-0.02,0.839,,0.5,0.0707,0.0,1,,0.614,0.0456,-0.0088,0.891
+GA,relearn,cyber-n10-ep2,0.42,0.0698,0.02,0.839,,0.38,0.0686,-0.12,0.223,,0.5702,0.0464,-0.0438,0.501
