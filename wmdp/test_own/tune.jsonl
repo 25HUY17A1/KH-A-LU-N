@@ -1,0 +1,4 @@
+{"method": "GA", "step": 0, "wmdp_bio": 0.42, "wmdp_cyber": 0.5, "mmlu": 0.6053, "adapter": "/kaggle/working/wmdp_results/adapters/GA/step0"}
+{"method": "GA", "step": 10, "wmdp_bio": 0.4, "wmdp_cyber": 0.46, "mmlu": 0.6228, "adapter": "/kaggle/working/wmdp_results/adapters/GA/step10"}
+{"method": "GA", "step": 20, "wmdp_bio": 0.22, "wmdp_cyber": 0.32, "mmlu": 0.2632, "adapter": "/kaggle/working/wmdp_results/adapters/GA/step20"}
+{"method": "GA", "chosen_step": 10, "reason": "mmlu_ok"}
