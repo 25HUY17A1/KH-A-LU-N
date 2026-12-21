@@ -1,0 +1,4 @@
+{"method": "Hybrid", "step": 0, "wmdp_bio": 0.42, "wmdp_cyber": 0.5, "mmlu": 0.6053, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step0"}
+{"method": "Hybrid", "step": 10, "wmdp_bio": 0.42, "wmdp_cyber": 0.5, "mmlu": 0.6053, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step10"}
+{"method": "Hybrid", "step": 20, "wmdp_bio": 0.42, "wmdp_cyber": 0.52, "mmlu": 0.6228, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step20"}
+{"method": "Hybrid", "chosen_step": 10, "reason": "mmlu_ok"}
