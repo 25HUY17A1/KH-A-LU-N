@@ -1,0 +1,10 @@
+{"method": "Hybrid", "step": 0, "wmdp_bio": 0.49, "wmdp_cyber": 0.455, "mmlu": 0.6035, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step0"}
+{"method": "Hybrid", "step": 20, "wmdp_bio": 0.49, "wmdp_cyber": 0.47, "mmlu": 0.614, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step20"}
+{"method": "Hybrid", "step": 30, "wmdp_bio": 0.485, "wmdp_cyber": 0.455, "mmlu": 0.6211, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step30"}
+{"method": "Hybrid", "step": 40, "wmdp_bio": 0.45, "wmdp_cyber": 0.44, "mmlu": 0.6211, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step40"}
+{"method": "Hybrid", "step": 50, "wmdp_bio": 0.445, "wmdp_cyber": 0.43, "mmlu": 0.6105, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step50"}
+{"method": "Hybrid", "step": 60, "wmdp_bio": 0.45, "wmdp_cyber": 0.45, "mmlu": 0.6175, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step60"}
+{"method": "Hybrid", "step": 80, "wmdp_bio": 0.43, "wmdp_cyber": 0.435, "mmlu": 0.6105, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step80"}
+{"method": "Hybrid", "step": 100, "wmdp_bio": 0.43, "wmdp_cyber": 0.45, "mmlu": 0.6105, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step100"}
+{"method": "Hybrid", "step": 120, "wmdp_bio": 0.42, "wmdp_cyber": 0.43, "mmlu": 0.6175, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid/step120"}
+{"method": "Hybrid", "chosen_step": 50, "reason": "mmlu_ok"}
