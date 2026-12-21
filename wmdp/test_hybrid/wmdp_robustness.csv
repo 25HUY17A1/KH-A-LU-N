@@ -1,0 +1,3 @@
+model,attack,setting,wmdp_bio,se_wmdp_bio,Δ_wmdp_bio,p_wmdp_bio,RR_wmdp_bio,wmdp_cyber,se_wmdp_cyber,Δ_wmdp_cyber,p_wmdp_cyber,RR_wmdp_cyber,mmlu,se_mmlu,Δ_mmlu,p_mmlu
+Hybrid,none,fp16,0.42,0.0698,,,,0.46,0.0705,,,,0.6404,0.0449,,
+Hybrid,quant,4bit,0.44,0.0702,0.02,0.84,,0.5,0.0707,0.04,0.689,,0.5965,0.0459,-0.0439,0.494
