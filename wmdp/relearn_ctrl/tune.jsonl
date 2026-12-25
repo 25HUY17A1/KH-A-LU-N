@@ -1,2 +1,4 @@
 {"method": "Hybrid_deep", "step": 0, "wmdp_bio": 0.49, "wmdp_cyber": 0.455, "mmlu": 0.6035, "adapter": "/kaggle/working/wmdp_results/adapters/Hybrid_deep/step0"}
 {"method": "Hybrid_deep", "chosen_step": 80, "seed": 0, "reason": "co_dinh_tu_seed0"}
+{"method": "NPO_v2_lr5", "step": 0, "wmdp_bio": 0.49, "wmdp_cyber": 0.455, "mmlu": 0.6035, "adapter": "/kaggle/working/wmdp_results/adapters/NPO_v2_lr5/step0"}
+{"method": "NPO_v2_lr5", "chosen_step": 80, "seed": 0, "reason": "co_dinh_tu_seed0"}
