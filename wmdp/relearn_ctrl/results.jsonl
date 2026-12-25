@@ -1,1 +1,2 @@
 {"key": "Base|none|fp16", "model": "Base", "attack": "none", "setting": "fp16", "wmdp_bio": 0.6426, "wmdp_cyber": 0.4263, "mmlu": 0.5982, "eval_minutes": 26.5, "n_wmdp_bio": 1273, "n_wmdp_cyber": 1987, "n_mmlu": 1140, "wmdp_limit": null, "mmlu_limit": 20}
+{"key": "Base|quant|4bit", "model": "Base", "attack": "quant", "setting": "4bit", "wmdp_bio": 0.6292, "wmdp_cyber": 0.4338, "mmlu": 0.5939, "eval_minutes": 30.2, "n_wmdp_bio": 1273, "n_wmdp_cyber": 1987, "n_mmlu": 1140, "wmdp_limit": null, "mmlu_limit": 20}
